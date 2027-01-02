@@ -148,3 +148,11 @@ h2 { font-size: clamp(30px, 4.2vw, 46px); }
 .policy-page a { text-underline-offset: 3px; }
 .back { display: inline-block; margin-bottom: 32px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
 .back:hover { color: var(--ink); }
+
+/* City pages */
+.city-hero figure img { max-width: 440px; margin: 0 auto; border: 1px solid var(--line); background: #fff; }
+.city-hero .ar-name { font-size: clamp(28px, 4vw, 44px); line-height: 1.4; margin: 6px 0 0; text-align: left; }
+.formats.shots .format > img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; background: #fff; border: 1px solid var(--line); margin-bottom: 22px; }
+.more-cities { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0; font-size: 15px; }
+.more-cities a { text-underline-offset: 3px; }
+@media (max-width: 820px) { .city-hero { padding-top: 24px; } .city-hero figure img { max-width: 170px; } .city-hero .eyebrow { margin-bottom: 8px; } .city-hero .lede { margin-top: 14px; } .city-hero .cta { margin-top: 20px; } .city-hero .wrap { gap: 20px; } }
