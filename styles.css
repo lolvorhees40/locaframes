@@ -53,7 +53,7 @@ nav.main a:hover { color: var(--ink); }
 .btn:hover { background: transparent; color: var(--ink); }
 .btn.ghost { background: transparent; color: var(--ink); }
 .btn.ghost:hover { background: var(--ink); color: var(--paper); }
-.btn.small { padding: 9px 15px; font-size: 13px; }
+.btn.small { padding: 9px 15px; font-size: 13px; white-space: nowrap; }
 @media (max-width: 860px) {
   nav.main { display: none; }
 }
@@ -159,3 +159,4 @@ h2 { font-size: clamp(30px, 4.2vw, 46px); }
 
 /* Business page: keep the quote button on the first phone screen */
 @media (max-width: 820px) { .trade-hero { padding-top: 16px; } .trade-hero .wrap { gap: 14px; } .trade-hero figure img { height: 150px; object-fit: cover; object-position: 50% 8%; } .trade-hero figcaption { margin-top: 6px !important; } .trade-hero .eyebrow { margin-bottom: 8px; } .trade-hero h1 { font-size: 34px; } .trade-hero .lede { margin-top: 12px; font-size: 15.5px; } .trade-hero .cta { margin-top: 18px; } }
+@media (min-width: 600px) and (max-width: 820px) { .trade-hero figure { max-width: 420px; } .trade-hero figure img { height: auto; } }
